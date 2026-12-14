@@ -8,6 +8,11 @@ Minecraft mod access repository for GunsUpgradeInfinitely
 058aa284-c0cf-4826-beae-9df1cb411623
 <!-- BLUMECORE-YOUTUBER:__global_blume__:END -->
 
+# BlumeCore: MrSpyplant
+<!-- BLUMECORE-YOUTUBER:HtbbY3OwKdsvbiu3vG6L:START -->
+c6751b8c-c9dd-47fa-a9eb-76b24cd7d0c0
+<!-- BLUMECORE-YOUTUBER:HtbbY3OwKdsvbiu3vG6L:END -->
+
 # BlumeCore: Wollech
 <!-- BLUMECORE-YOUTUBER:3s2dMCyuOQoKGWiMEiux:START -->
 704731ad-d3e2-4d34-af7e-d33937fc97db
